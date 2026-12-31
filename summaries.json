@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-31",
   "summaries": [
     {
-      "id": "week-1-math",
+      "id": "chem-01",
       "week": "الأسبوع الأول",
-      "subject": "الرياضيات",
-      "title": "ملخص تجريبي - التفاضل",
-      "fileUrl": "https://raw.githubusercontent.com/bdrqasmmsror-star/khuttati-summaries/main/README.md"
+      "subject": "الكيمياء",
+      "title": "الدرس الأول: العناصر الانتقالية — موقعها، تعريفها، وخواصها العامة",
+      "fileUrl": "https://raw.githubusercontent.com/bdrqasmmsror-star/khuttati-summaries/refs/heads/main/summaries/chem-01.txt"
     }
   ]
 }
